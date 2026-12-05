@@ -76,6 +76,8 @@ K12-KGraph 是**首个**开源、多学科、以官方教材为基底、把上�
 | **任务族 / 合成来源** | Ground · Prereq · Neighbor · Evidence · Locate | 节点属性合成 + 关系模板合成 + 确定性模板 |
 | **关键结论** | 即使 Gemini-3-Flash 也只达到 **57.1%** EM | 在 2,300 条样本预算下超过 8 个主流 SFT 语料 |
 
+[OmniEdu](https://github.com/haolpku/Omni-Edu) 使用 K12-Bench 评测模型的课程理解能力。4B、9B 和 27B 三个尺寸的成绩见 [OmniEdu-Pro 评测结果](https://github.com/haolpku/Omni-Edu#omniedu-pro-results)。
+
 ---
 
 ## 📊 K12-Bench Leaderboard（zero-shot，单位 %）

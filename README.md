@@ -77,6 +77,8 @@ K12-KGraph is the first open, multi-subject, official-textbook-grounded knowledg
 | **Task families / sources** | Ground · Prereq · Neighbor · Evidence · Locate | Node-grounded + Edge-grounded + Deterministic templates |
 | **Headline result** | Gemini-3-Flash reaches only **57.1%** EM | Beats 8 mainstream SFT corpora on GaokaoBench & EduEval under a strict 2,300-sample budget |
 
+The [OmniEdu](https://github.com/haolpku/Omni-Edu) model family uses K12-Bench to evaluate curriculum grounding. See the [OmniEdu-Pro benchmark results](https://github.com/haolpku/Omni-Edu#omniedu-pro-results) for the 4B, 9B, and 27B models.
+
 ---
 
 ## 📊 Leaderboard Snapshot (K12-Bench, zero-shot)

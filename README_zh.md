@@ -290,6 +290,16 @@ GitHub Issue 48 小时内响应。
 
 ---
 
+## 加入社区
+
+欢迎加入 [OmniEdu 社区](https://github.com/haolpku/Omni-Edu#join-the-community)，一起讨论 K12-KGraph，分享 K12-Bench 的评测经验，交流如何用知识图谱把模型的回答和课程知识点对应起来。
+
+<p align="left">
+  <img width="70%" alt="OmniEdu 社区邀请" src="https://github.com/user-attachments/assets/c101195d-e5e6-42f3-b108-07c4892e6fda" />
+</p>
+
+---
+
 <div align="center">
   <sub>
     用心打造 ·

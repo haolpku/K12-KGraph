@@ -295,6 +295,16 @@ If you find K12-KGraph useful in your research, please cite:
 
 ---
 
+## Join the Community
+
+Join the [OmniEdu community](https://github.com/haolpku/Omni-Edu#join-the-community) to discuss K12-KGraph, share how you use K12-Bench, or compare approaches to aligning models with the curriculum.
+
+<p align="left">
+  <img width="70%" alt="OmniEdu community invitation" src="https://github.com/user-attachments/assets/c101195d-e5e6-42f3-b108-07c4892e6fda" />
+</p>
+
+---
+
 <div align="center">
   <sub>
     Made with care by the K12-KGraph team ·
